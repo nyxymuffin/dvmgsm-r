@@ -35,3 +35,4 @@ jobs:
           name: dvm-gsmr-build
           path: |
             **/bin/x64/Release/net8.0-windows7.0/
+          retention-days: 30
